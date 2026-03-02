@@ -2173,7 +2173,7 @@ local Library do
                 Instances:Create("UIPadding", {
                 Parent = Items["LeftTabs"].Instance,
                 Name = "\0",
-                PaddingTop = UDimNew(0, 80),
+                PaddingTop = UDimNew(0, 15),
                 PaddingBottom = UDimNew(0, 15),
                 PaddingRight = UDimNew(0, 12),
                 PaddingLeft = UDimNew(0, 12)
@@ -6190,4 +6190,5 @@ end
 getgenv().Library = Library
 
 return Library
+
 
