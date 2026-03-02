@@ -2022,8 +2022,9 @@ local Library do
                     Name = "\0",
                     Visible = true,
                     BorderColor3 = FromRGB(0, 0, 0),
-                    AnchorPoint = Vector2New(1, 0),
+                    AnchorPoint = Vector2New(0, 0),
                     BackgroundTransparency = 0.05,
+                    Position = UDim2New(0, 0, 0, 0),
                     Size = UDim2New(0, 210, 1, 0),
                     ZIndex = 2,
                     BorderSizePixel = 0,
@@ -2285,8 +2286,8 @@ local Library do
                     Name = "\0",
                     BorderColor3 = FromRGB(0, 0, 0),
                     BackgroundTransparency = 1,
-                    Position = UDim2New(0, 0, 0, 55),
-                    Size = UDim2New(1, 0, 1, -55),
+                    Position = UDim2New(0, 210, 0, 55),
+                    Size = UDim2New(1, -210, 1, -55),
                     ZIndex = 2,
                     BorderSizePixel = 0,
                     BackgroundColor3 = FromRGB(18, 17, 27)
@@ -6189,3 +6190,4 @@ end
 getgenv().Library = Library
 
 return Library
+
