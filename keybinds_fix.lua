@@ -2950,7 +2950,7 @@ local Library do
                     TextTransparency = 0,
                     Text = string.upper(Name),
                     AutomaticSize = Enum.AutomaticSize.X,
-                    Size = UDim2New(1, 0, 0, 14),
+                    Size = UDim2New(1, 0, 0, 25),
                     BorderSizePixel = 0,
                     BackgroundTransparency = 1,
                     TextXAlignment = Enum.TextXAlignment.Left,
@@ -6190,5 +6190,6 @@ end
 getgenv().Library = Library
 
 return Library
+
 
 
